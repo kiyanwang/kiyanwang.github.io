@@ -1,0 +1,9 @@
+name: livery
+description: Brand palette generator that starts from your colour. Lock a primary, pick a mood and audience, and get named palettes with the reasoning, live Google Fonts specimens, WCAG contrast checks, and CSS, Tailwind or design-token export.
+tags:
+  - React
+  - Design
+  - Tools
+github_url: https://github.com/kiyanwang/livery
+live_url: https://kiyanwang.github.io/livery/
+featured: true
